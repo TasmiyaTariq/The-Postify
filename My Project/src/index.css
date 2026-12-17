@@ -1,0 +1,272 @@
+
+@import "tailwindcss";
+
+/* ================================
+   THE POSTIFY - GLOBAL BASE STYLES
+================================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #070d14;
+  color: #ffffff;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  transition: color 0.2s ease;
+}
+
+/* ================================
+   DARK MODE
+================================ */
+
+html:not(.light) body {
+  background: #070d14;
+  color: #ffffff;
+}
+
+/* ================================
+   LIGHT MODE - GLOBAL
+================================ */
+
+html.light body {
+  background: #ffffff;
+  color: #111827;
+}
+
+html.light {
+  color-scheme: light;
+}
+
+/* Text colors */
+
+html.light [class~="text-white"],
+html.light [class*="text-slate-100"],
+html.light [class*="text-slate-200"],
+html.light [class*="text-slate-300"] {
+  color: #111827;
+}
+
+html.light [class*="text-slate-400"] {
+  color: #64748b;
+}
+
+html.light [class*="text-slate-500"] {
+  color: #64748b;
+}
+
+html.light [class*="text-slate-600"] {
+  color: #475569;
+}
+
+/* Main dark backgrounds */
+
+html.light [class~="bg-black"],
+html.light [class~="bg-slate-950"],
+html.light [class~="bg-[#070D14]"],
+html.light [class~="bg-[#09131D]"],
+html.light [class~="bg-[#050A10]"] {
+  background-color: #ffffff;
+}
+
+/* Light gray surfaces */
+
+html.light [class~="bg-[#101F2D]"],
+html.light [class~="bg-[#080F19]"],
+html.light [class~="bg-[#0B1722]"],
+html.light [class~="bg-[#070F18]"],
+html.light [class~="bg-[#0B1520]"],
+html.light [class~="bg-[#0D1B27]"],
+html.light [class~="bg-[#07131D]"],
+html.light [class~="bg-[#0C1C28]"] {
+  background-color: #f8fafc;
+}
+
+/* Transparent white backgrounds */
+
+html.light [class*="bg-white/"] {
+  background-color: #f1f5f9;
+}
+
+/* Borders */
+
+html.light [class*="border-white/"],
+html.light [class*="border-slate-700"],
+html.light [class*="border-slate-800"] {
+  border-color: #e2e8f0;
+}
+
+/* Inputs */
+
+html.light input,
+html.light textarea,
+html.light select {
+  background-color: #ffffff;
+  color: #111827;
+  border-color: #cbd5e1;
+}
+
+html.light input::placeholder,
+html.light textarea::placeholder {
+  color: #94a3b8;
+}
+
+html.light option {
+  background: #ffffff;
+  color: #111827;
+}
+
+/* Links */
+
+html.light a:not([class*="text-cyan"]):not([class*="text-blue"]) {
+  color: inherit;
+}
+
+/* Hover backgrounds */
+
+html.light [class*="hover:bg-white"]:hover {
+  background-color: #f1f5f9;
+}
+
+/* Keep cyan, blue, sky and emerald accents unchanged */
+
+/* ================================
+   HOME PAGE
+================================ */
+
+html.light .thepostify-home {
+  background-color: #ffffff;
+  color: #111827;
+}
+
+html.light .thepostify-home [class~="bg-[#070D14]"],
+html.light .thepostify-home [class~="bg-[#09131D]"],
+html.light .thepostify-home [class~="bg-[#050A10]"] {
+  background-color: #ffffff;
+}
+
+html.light .thepostify-home [class~="bg-[#101F2D]"],
+html.light .thepostify-home [class~="bg-[#080F19]"],
+html.light .thepostify-home [class~="bg-[#0B1722]"],
+html.light .thepostify-home [class~="bg-[#070F18]"],
+html.light .thepostify-home [class~="bg-[#0B1520]"],
+html.light .thepostify-home [class~="bg-[#0D1B27]"],
+html.light .thepostify-home [class~="bg-[#07131D]"],
+html.light .thepostify-home [class~="bg-[#0C1C28]"] {
+  background-color: #f8fafc;
+}
+
+/* Home page gradients */
+
+html.light .thepostify-home [class*="from-[#101F2D]"] {
+  --tw-gradient-from: #ffffff var(--tw-gradient-from-position);
+}
+
+html.light .thepostify-home [class*="to-[#080F19]"] {
+  --tw-gradient-to: #f1f5f9 var(--tw-gradient-to-position);
+}
+
+html.light .thepostify-home [class*="via-[#0B1520]"] {
+  --tw-gradient-via: #f8fafc var(--tw-gradient-via-position);
+}
+
+html.light .thepostify-home [class*="to-[#070D14]"] {
+  --tw-gradient-to: #ffffff var(--tw-gradient-to-position);
+}
+
+/* ================================
+   SCROLLBAR
+================================ */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070d14;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 10px;
+}
+
+html.light ::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+html.light ::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+}
+
+/* ================================
+   TEXT SELECTION
+================================ */
+
+::selection {
+  background: rgba(34, 211, 238, 0.3);
+  color: inherit;
+}
+
+/* ================================
+   THEME TRANSITIONS
+================================ */
+
+body,
+header,
+nav,
+main,
+section,
+footer,
+aside,
+article,
+input,
+textarea,
+select,
+button {
+  transition:
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+/* SETTINGS PAGE LIGHT MODE FIXES */
+
+html.light .thepostify-settings .theme-preview-dark {
+  background-color: #0b1220 !important;
+}
+
+html.light .thepostify-settings .theme-preview-light {
+  background-color: #ffffff !important;
+}
+
+html.light .thepostify-settings button.bg-\[\#0A66C2\],
+html.light .thepostify-settings button.bg-\[\#0A66C2\] * {
+  color: #ffffff !important;
+}
+
+html.light .thepostify-settings .theme-preview-dark .bg-slate-400\/40,
+html.light .thepostify-settings .theme-preview-dark .bg-slate-400\/20 {
+  background-color: #64748b;
+}
